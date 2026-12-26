@@ -43,8 +43,8 @@ nav a:hover, .footer a:not(.brand):hover { text-decoration: underline; text-unde
 .hero-inner {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2.45fr) minmax(0, 1fr);
-  grid-template-areas: "nokoss copy cafe" ". more .";
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 2.45fr) minmax(0, 1.35fr);
+  grid-template-areas: "jars copy cafe" ". more .";
   align-items: center;
   text-align: center;
   gap: 29px 12px;
@@ -62,13 +62,13 @@ nav a:hover, .footer a:not(.brand):hover { text-decoration: underline; text-unde
   border-radius: 50%;
 }
 .hero-seal img { width: 96px; }
-.hero-nokoss { grid-area: nokoss; }
-.hero-cafe { grid-area: cafe; }
+.hero-jars { grid-area: jars; display: flex; align-items: center; }
+.hero-jars .hero-photo { width: 50%; }
+.hero-cafe { grid-area: cafe; width: 72%; justify-self: center; }
 .hero-photo { mix-blend-mode: multiply; }
 .hero-photo img {
   aspect-ratio: 3 / 4;
   object-fit: cover;
-  clip-path: inset(0 round 48% 48% 0 0);
 }
 .hero-more {
   grid-area: more;
@@ -109,6 +109,9 @@ h3 { font-size: clamp(26px, 3vw, 37px); line-height: 1.18; margin: 0 0 5px; lett
 .product-description { max-width: 45ch; color: var(--muted); line-height: 1.55; margin-bottom: 20px; }
 .order { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: fit-content; margin-top: auto; min-height: 44px; padding: 8px 14px; border: 1px solid #adb29e; border-radius: 5px; color: var(--green); font-size: 14px; font-weight: 700; }
 .order:hover { background: #e9eee4; }
+.product-formats { margin-top: auto; }
+.product-formats > p { font-size: 13px; font-weight: 700; margin-bottom: 8px; }
+.format-links { display: flex; flex-wrap: wrap; gap: 7px; }
 .contact { background: var(--green); color: #fffdf6; }
 .contact-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px 48px; padding-block: 49px; }
 .contact h2 { font-size: clamp(32px, 4vw, 48px); }
@@ -130,16 +133,15 @@ h3 { font-size: clamp(26px, 3vw, 37px); line-height: 1.18; margin: 0 0 5px; lett
   nav a { min-height: 44px; display: inline-flex; align-items: center; }
   .header-contact { font-size: 12px; padding: 8px 11px; }
   .hero-inner {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    grid-template-areas: "copy copy" "nokoss cafe" "more more";
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    grid-template-areas: "copy copy" "jars cafe" "more more";
     gap: 13px 10px;
     padding-block: 30px 14px;
   }
   .hero-seal { width: 92px; margin-bottom: 13px; }
   .hero-seal img { width: 71px; }
-  .hero-photo { width: min(100%, 150px); }
-  .hero-nokoss { justify-self: end; }
-  .hero-cafe { justify-self: start; }
+  .hero-jars { width: min(100%, 260px); justify-self: end; }
+  .hero-cafe { width: min(100%, 130px); justify-self: start; }
   .hero-photo img { aspect-ratio: 1; object-fit: contain; }
   h1 { font-size: clamp(39px, 10.2vw, 61px); }
   .intro { font-size: 15px; margin: 13px auto 16px; }
