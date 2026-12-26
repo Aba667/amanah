@@ -45,7 +45,8 @@ nav a:hover, .footer a:not(.brand):hover { text-decoration: underline; text-unde
 .hero-figure { background: var(--cream); overflow: hidden; border-radius: 3px; }
 .hero-figure img { aspect-ratio: 1.18; object-fit: cover; }
 h1, h2, h3, h4 { font-family: var(--display); font-weight: 500; }
-h1 { font-size: clamp(46px, 6vw, 88px); line-height: 1.01; letter-spacing: -.055em; max-width: 10ch; }
+h1 { font-size: clamp(42px, 5.3vw, 76px); line-height: 1.02; letter-spacing: -.055em; max-width: 16ch; }
+.shipping { color: #eee3d1; font-size: 13px; font-weight: 700; margin-bottom: 12px; }
 .intro { color: #eee3d1; line-height: 1.6; margin: 22px 0 25px; max-width: 39ch; font-size: 17px; }
 .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 19px; }
 .button { display: inline-flex; min-height: 48px; border-radius: 3px; gap: 10px; align-items: center; justify-content: center; padding: 10px 17px; font-size: 14px; font-weight: 700; }
@@ -104,7 +105,7 @@ h2 { font-size: clamp(36px, 4.65vw, 60px); line-height: 1.06; letter-spacing: -.
   .header-contact { font-size: 12px; padding: 8px 11px; }
   .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 15px; padding-block: 29px 19px; }
   .hero-copy { padding-block: 0; }
-  h1 { font-size: clamp(43px, 10.6vw, 67px); max-width: 12ch; }
+  h1 { font-size: clamp(39px, 10.2vw, 64px); }
   .intro { font-size: 15px; margin: 13px 0 15px; }
   .hero-actions { gap: 4px 11px; }
   .hero-actions .button { padding-inline: 10px; min-height: 44px; font-size: 13px; }
