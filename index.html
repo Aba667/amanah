@@ -27,24 +27,17 @@
     <section class="hero" id="accueil" aria-labelledby="titre">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <div class="hero-seal" aria-hidden="true">
-            <img src="assets/amanah-etiquette.png" width="456" height="156" alt="">
-          </div>
           <h1 id="titre">Bienvenue chez Amanah</h1>
-          <p class="intro">Nokoss Passe Partout, Sauce piment<br>et Café Touba au diar.</p>
+          <p class="intro">Le Nokoss Passe Partout et la Sauce piment pour la table. Le Café Touba au diar pour la tasse.</p>
           <div class="hero-actions">
-            <a class="button button-green" href="#produits">Voir les produits</a>
-            <a class="button button-outline" href="https://wa.me/221781858528">Commander sur WhatsApp</a>
+            <a class="button button-cream" href="#produits">Voir les produits</a>
+            <a class="hero-contact" href="https://wa.me/221781858528">Commander sur WhatsApp <span aria-hidden="true">↗</span></a>
           </div>
+          <a class="hero-more" href="#presentation">Qui sommes-nous ? <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="hero-jars" aria-hidden="true">
-          <div class="hero-photo"><img src="assets/nokoss.webp" width="920" height="820" alt=""></div>
-          <div class="hero-photo"><img src="assets/sauce-piment.webp" width="920" height="820" alt=""></div>
-        </div>
-        <div class="hero-photo hero-cafe" aria-hidden="true">
-          <img src="assets/cafe-touba.webp" width="920" height="820" alt="">
-        </div>
-        <a class="hero-more" href="#presentation">Qui sommes-nous ? <span aria-hidden="true">↓</span></a>
+        <figure class="hero-figure">
+          <img src="assets/produits-amanah.webp" width="1180" height="1060" fetchpriority="high" alt="Les trois produits Amanah : Nokoss, Sauce piment et Café Touba">
+        </figure>
       </div>
     </section>
 
@@ -62,50 +55,74 @@
 
     <section class="catalog wrap" id="produits" aria-labelledby="titre-produits">
       <h2 id="titre-produits">Nos produits</h2>
-      <div class="product-list">
-        <article class="product">
-          <div class="product-image">
-            <img src="assets/nokoss.webp" alt="Pot Amanah de Nokoss Passe Partout, 500 g" width="920" height="820" loading="lazy">
-          </div>
-          <div class="product-copy">
-            <h3>Nokoss Passe Partout</h3>
-            <p class="product-meta">Pot de 500 g</p>
-            <p class="product-description">Assaisonnement à base d’ail, d’oignons verts, de piment et d’épices.</p>
-            <a class="order" href="https://wa.me/221781858528?text=Bonjour%20Amanah%2C%20je%20voudrais%20commander%20du%20Nokoss%20Passe%20Partout%20%28500%20g%29." aria-label="Commander le Nokoss sur WhatsApp">Commander sur WhatsApp</a>
-          </div>
-        </article>
-        <article class="product">
-          <div class="product-image">
-            <img src="assets/sauce-piment.webp" alt="Pot Amanah de Sauce piment, 500 g" width="920" height="820" loading="lazy">
-          </div>
-          <div class="product-copy">
-            <h3>Sauce piment</h3>
-            <p class="product-meta">Pot de 500 g</p>
-            <p class="product-description">À ajouter dans un plat ou à servir à table.</p>
-            <a class="order" href="https://wa.me/221781858528?text=Bonjour%20Amanah%2C%20je%20voudrais%20commander%20un%20pot%20de%20Sauce%20piment%20%28500%20g%29." aria-label="Commander la Sauce piment sur WhatsApp">Commander sur WhatsApp</a>
-          </div>
-        </article>
-        <article class="product">
-          <div class="product-image">
-            <img src="assets/cafe-touba.webp" alt="Sachet Amanah de Café Touba, 1 kg" width="920" height="820" loading="lazy">
-          </div>
-          <div class="product-copy">
-            <h3>Café Touba</h3>
-            <p class="product-meta">Sachets de 250 g, 500 g et 1 kg</p>
-            <p class="product-description">Café moulu au diar.</p>
-            <div class="product-formats" role="group" aria-labelledby="formats-cafe">
-              <p id="formats-cafe">Commander sur WhatsApp</p>
-              <div class="format-links">
-                <a class="order" aria-label="Commander du Café Touba en 250 g sur WhatsApp" href="https://wa.me/221781858528?text=Bonjour%20Amanah%2C%20je%20voudrais%20commander%20du%20Caf%C3%A9%20Touba%20%28250%20g%29.">250 g</a>
-                <a class="order" aria-label="Commander du Café Touba en 500 g sur WhatsApp" href="https://wa.me/221781858528?text=Bonjour%20Amanah%2C%20je%20voudrais%20commander%20du%20Caf%C3%A9%20Touba%20%28500%20g%29.">500 g</a>
-                <a class="order" aria-label="Commander du Café Touba en 1 kg sur WhatsApp" href="https://wa.me/221781858528?text=Bonjour%20Amanah%2C%20je%20voudrais%20commander%20du%20Caf%C3%A9%20Touba%20%281%20kg%29.">1 kg</a>
-              </div>
+      <section class="collection" aria-labelledby="titre-assaisonnements">
+        <div class="collection-heading">
+          <h3 id="titre-assaisonnements">Assaisonnements</h3>
+        </div>
+        <div class="product-list seasoning-list">
+          <article class="product">
+            <div class="product-image">
+              <img src="assets/nokoss.webp" alt="Pot Amanah de Nokoss Passe Partout, 500 g" width="920" height="820" loading="lazy">
             </div>
-          </div>
-        </article>
-      </div>
+            <div class="product-copy">
+              <h4>Nokoss Passe Partout</h4>
+              <p class="product-meta">Pot de 500 g</p>
+            <p class="product-description">Ail, oignons verts, piment et épices.</p>
+              <a class="order" href="https://wa.me/221781858528?text=Bonjour%20Amanah%2C%20je%20voudrais%20commander%20du%20Nokoss%20Passe%20Partout%20%28500%20g%29." aria-label="Commander le Nokoss sur WhatsApp">Commander <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="product">
+            <div class="product-image">
+              <img src="assets/sauce-piment.webp" alt="Pot Amanah de Sauce piment, 500 g" width="920" height="820" loading="lazy">
+            </div>
+            <div class="product-copy">
+              <h4>Sauce piment</h4>
+              <p class="product-meta">Pot de 500 g</p>
+            <p class="product-description">À ajouter dans un plat ou à servir à table.</p>
+              <a class="order" href="https://wa.me/221781858528?text=Bonjour%20Amanah%2C%20je%20voudrais%20commander%20un%20pot%20de%20Sauce%20piment%20%28500%20g%29." aria-label="Commander la Sauce piment sur WhatsApp">Commander <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="collection" aria-labelledby="titre-cafe">
+        <div class="collection-heading">
+          <h3 id="titre-cafe">Café Touba</h3>
+          <p>Café moulu au diar.</p>
+        </div>
+        <div class="product-list coffee-list">
+          <article class="product">
+            <div class="product-image">
+              <img src="assets/cafe-touba-250g.webp" alt="Pot blanc de Café Touba Amanah, 250 g" width="920" height="820" loading="lazy">
+            </div>
+            <div class="product-copy">
+              <h4>250 g</h4>
+              <p class="product-meta">Pot</p>
+              <a class="order" href="https://wa.me/221781858528?text=Bonjour%20Amanah%2C%20je%20voudrais%20commander%20du%20Caf%C3%A9%20Touba%20%28250%20g%29." aria-label="Commander du Café Touba en 250 g sur WhatsApp">Commander <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="product">
+            <div class="product-image">
+              <img src="assets/cafe-touba-500g.webp" alt="Sachet noir de Café Touba Amanah, 500 g" width="920" height="820" loading="lazy">
+            </div>
+            <div class="product-copy">
+              <h4>500 g</h4>
+              <p class="product-meta">Sachet</p>
+              <a class="order" href="https://wa.me/221781858528?text=Bonjour%20Amanah%2C%20je%20voudrais%20commander%20du%20Caf%C3%A9%20Touba%20%28500%20g%29." aria-label="Commander du Café Touba en 500 g sur WhatsApp">Commander <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="product">
+            <div class="product-image">
+              <img src="assets/cafe-touba.webp" alt="Sachet blanc de Café Touba Amanah, 1 kg" width="920" height="820" loading="lazy">
+            </div>
+            <div class="product-copy">
+              <h4>1 kg</h4>
+              <p class="product-meta">Sachet</p>
+              <a class="order" href="https://wa.me/221781858528?text=Bonjour%20Amanah%2C%20je%20voudrais%20commander%20du%20Caf%C3%A9%20Touba%20%281%20kg%29." aria-label="Commander du Café Touba en 1 kg sur WhatsApp">Commander <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
     </section>
-
     <section class="contact" id="contact" aria-labelledby="titre-contact">
       <div class="wrap contact-inner">
         <div>
